@@ -20,11 +20,3 @@ The application will use a multi-tenant architecture, meaning multiple agencies 
 Technology Stack: Nuxt 3, TypeScript, ASP.NET Core Web API, Supabase PostgreSQL, Supabase Auth, Supabase RLS, and Razorpay.
 
 Business Model: B2B SaaS with recurring monthly and yearly subscriptions charged to real estate agencies.
-
-
-dotnet user-secrets set Razorpay:KeyId rzp_test_MwbkBdowmoQC1c
-dotnet user-secrets set Razorpay:KeySecret C2rVPgS7ApBncvD5m8aieuIF
-dotnet user-secrets set Razorpay:Plans:starter:monthly plan_UHoyerHZRHp6C5
-dotnet user-secrets set Razorpay:Plans:starter:yearly  plan_UHoz8bNxF9Xtw7
-dotnet user-secrets set Razorpay:Plans:growth:monthly  plan_UHoxbRaLssXCKQ
-dotnet user-secrets set Razorpay:Plans:growth:yearly   plan_UHoyK1c3D6EfP5
