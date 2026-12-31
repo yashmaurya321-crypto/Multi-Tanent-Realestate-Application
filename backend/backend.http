@@ -1,0 +1,13 @@
+@host = http://localhost:5153
+@token = paste-supabase-access-token
+
+GET {{host}}/api/onboarding/status
+Authorization: Bearer {{token}}
+
+###
+
+POST {{host}}/api/onboarding/agency
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "agencyName": "Sharma Realty", "organizationName": "Virar Branch", "city": "Virar", "phone": "9999999999" }

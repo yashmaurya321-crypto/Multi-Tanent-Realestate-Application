@@ -1,0 +1,15 @@
+Project setup: repos, Supabase projects, environment variables, and the database schema (every tenant table gets agency_id).
+Auth: signup, login, logout, password reset, and email verification with Supabase Auth.
+Agency onboarding (tenancy): a new user creates an agency and becomes its owner, plus RLS policies and the tenant-resolution middleware in ASP.NET Core.
+Roles and permissions: SaaS Admin, Agency Owner, Agency Admin, Broker, and Employee, enforced in both RLS and the API.
+App shell and a basic dashboard: layout, role-based sidebar, route guards, and a placeholder dashboard with empty stat cards.
+Team management: invite employees and brokers, accept-invitation flow, change roles, and deactivate users.
+Property management: CRUD, images, filters, and search.
+Customer management: profiles, preferences, and interaction history.
+Broker management: profiles, commission rates, and property assignment.
+Lead management: pipeline, assignment to brokers, and convert lead to customer.
+Site visits: scheduling, status tracking, feedback, and reminders.
+Sales and commissions: negotiations, completed deals, and commission calculation.
+Subscription and billing: plans, Razorpay checkout, webhooks, trial period, and feature limits per plan.
+Real dashboard and reports: connect the dashboard cards to real data, add charts, broker performance, and export.
+SaaS admin panel: manage agencies, suspend or activate tenants, and view platform revenue.

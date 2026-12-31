@@ -1,0 +1,30 @@
+Multi-Tenant Real Estate Management SaaS
+
+Build a cloud-based real estate management platform where multiple real estate agencies, property brokers, and property consultants can register and manage their businesses.
+
+Each agency gets its own private workspace to manage property listings, customers, leads, brokers, employees, site visits, sales, and commissions.
+
+The platform will include:
+- Agency Management: Agencies can register, create their organization, invite employees, and manage their teams.
+- Property Management: Add, edit, delete, and manage residential and commercial properties for sale or rent, including images, prices, locations, amenities, and property details.
+- Lead Management: Store potential customers, track their requirements, assign leads to brokers, and monitor lead conversion.
+- Broker Management: Manage brokers, assign properties and leads, track performance, and calculate commissions.
+- Customer Management: Maintain customer profiles, contact information, property preferences, and interaction history.
+- Site Visit Management: Schedule property visits, assign brokers, track visit status, and record customer feedback.
+- Sales Management: Track negotiations, completed deals, transactions, and commissions.
+- Reports and Analytics: Display total properties, active leads, completed deals, monthly sales, revenue, and broker performance.
+- Role-Based Access: Provide different permissions for SaaS administrators, agency owners, agency admins, brokers, and employees.
+- Subscription Management: Offer monthly and yearly subscription plans through Razorpay.
+The application will use a multi-tenant architecture, meaning multiple agencies can use the same platform while keeping their data completely isolated from one another.
+
+Technology Stack: Nuxt 3, TypeScript, ASP.NET Core Web API, Supabase PostgreSQL, Supabase Auth, Supabase RLS, and Razorpay.
+
+Business Model: B2B SaaS with recurring monthly and yearly subscriptions charged to real estate agencies.
+
+
+dotnet user-secrets set Razorpay:KeyId rzp_test_MwbkBdowmoQC1c
+dotnet user-secrets set Razorpay:KeySecret C2rVPgS7ApBncvD5m8aieuIF
+dotnet user-secrets set Razorpay:Plans:starter:monthly plan_UHoyerHZRHp6C5
+dotnet user-secrets set Razorpay:Plans:starter:yearly  plan_UHoz8bNxF9Xtw7
+dotnet user-secrets set Razorpay:Plans:growth:monthly  plan_UHoxbRaLssXCKQ
+dotnet user-secrets set Razorpay:Plans:growth:yearly   plan_UHoyK1c3D6EfP5
